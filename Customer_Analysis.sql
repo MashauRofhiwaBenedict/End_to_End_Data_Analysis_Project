@@ -1,6 +1,5 @@
 -- =====================================================================
 -- Customer Shopping Behavior: Phase 2 SQL analysis (MySQL 8+)
--- Table: customer  |  Make sure USE retail_db is active
 -- Loyal customer = 10 or more previous purchases (matches loyal_customer column)
 -- =====================================================================
 
